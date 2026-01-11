@@ -1,0 +1,10 @@
+^C:\USERS\ADMIN\DESKTOP\NEW\BUILD\CMAKEFILES\B5B982FBA1F1972DBADA28AA419EC662\GENERATE.STAMP.RULE
+setlocal
+C:\Users\Public\Downloads\bin\cmake.exe -SC:/Users/ADMIN/Desktop/NEW -BC:/Users/ADMIN/Desktop/NEW/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/ADMIN/Desktop/NEW/build/GeminiChatbot.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

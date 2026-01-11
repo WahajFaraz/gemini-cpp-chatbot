@@ -1,0 +1,10 @@
+^C:\USERS\ADMIN\DESKTOP\NEW\BUILD\_DEPS\NLOHMANN_JSON-SUBBUILD\CMAKEFILES\CF0B9342524B47A9E40C0DD0267432B2\GENERATE.STAMP.RULE
+setlocal
+C:\Users\Public\Downloads\bin\cmake.exe -SC:/Users/ADMIN/Desktop/NEW/build/_deps/nlohmann_json-subbuild -BC:/Users/ADMIN/Desktop/NEW/build/_deps/nlohmann_json-subbuild --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/ADMIN/Desktop/NEW/build/_deps/nlohmann_json-subbuild/nlohmann_json-populate.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

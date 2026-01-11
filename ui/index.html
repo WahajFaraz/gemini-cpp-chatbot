@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gemini Chatboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="orb orb-one"></div>
+    <div class="orb orb-two"></div>
+
+    <main class="shell">
+        <header class="app-header">
+            <div>
+                <p class="eyebrow">OpenRouter · Gemini 2.0 Flash</p>
+                <h1>Gemini Chatboard</h1>
+                <p class="tagline">A crisp conversational canvas powered by OpenRouter. Ask away.</p>
+            </div>
+            <button id="new-chat" class="ghost-btn">Start fresh</button>
+        </header>
+
+        <section id="chat-window" class="chat-window">
+            <div class="empty-state">
+                <h2>Hey there 👋</h2>
+                <p>Kick off the conversation. I'll keep the thread tidy and responsive.</p>
+            </div>
+        </section>
+
+        <form id="chat-form" class="composer">
+            <textarea id="user-input" rows="1" placeholder="Type your prompt..."></textarea>
+            <div class="actions">
+                <span id="status-pill" class="status-pill">Idle</span>
+                <button type="submit" class="send-btn">Send ↗</button>
+            </div>
+        </form>
+    </main>
+
+    <template id="message-template">
+        <article class="bubble">
+            <div class="bubble__meta">
+                <span class="bubble__role"></span>
+                <time class="bubble__time"></time>
+            </div>
+            <p class="bubble__text"></p>
+        </article>
+    </template>
+
+    <script src="app.js" type="module"></script>
+</body>
+
+</html>
